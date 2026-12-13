@@ -10,7 +10,7 @@ defmodule Mix.Tasks.Compile.BinaryPhoenixTasks do
     "ebin/Elixir.PhoenixTasks.Command.beam" =>
       "05B0806FAE2AF942FB2677DFDB20FC4FC4267078553544B496FDF89DB5BA5D5E",
     "ebin/Elixir.PhoenixTasks.Components.beam" =>
-      "CA7636BC3CE8344CF5E22DE3BA4EF3AC2EA6B7195487F6DF8251471D48D4E1F3",
+      "A0C2A62D512EB984B052D07BC83142F8618F6E009F42B4252C132629F6971D9D",
     "ebin/Elixir.PhoenixTasks.Data.beam" =>
       "DDC6DA8B8742A9CBCC6AC0F3EEE68D29E15CBEA9F783FE3A084C62F5A3CB9804",
     "ebin/Elixir.PhoenixTasks.Observation.beam" =>
@@ -29,7 +29,7 @@ defmodule Mix.Tasks.Compile.BinaryPhoenixTasks do
       "648831E7EA10EB56E7690497DCFD44AFC62AF23BC3829FF9E02DE0B6BAE8D6B4",
     "ebin/Elixir.PhoenixTasks.beam" =>
       "C2F33C9F421E36ACC60DFB4FC835DB9732097F3D4250380AE18A0D7FC270C189",
-    "ebin/phoenix_tasks.app" => "B8645FFBA084AEADC4E70A30F9409304ABA066525E2AB9BF60ABEA52AD2E39F5"
+    "ebin/phoenix_tasks.app" => "7A1F547BB43D38ECACE5EE42DAF0789EEA6D66AE8FF96B1727C80CB379394AB7"
   }
 
   @impl true
@@ -64,7 +64,7 @@ defmodule Compiled.PhoenixTasks.MixProject do
   def project do
     [
       app: :phoenix_tasks,
-      version: "0.0.50",
+      version: "0.0.51",
       elixir: "~> 1.20.0",
       compilers: [:binary_phoenix_tasks],
       deps: [

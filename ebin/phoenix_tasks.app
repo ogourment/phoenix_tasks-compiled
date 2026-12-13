@@ -16,4 +16,4 @@
                              phoenix_html]},
               {description,"phoenix_tasks"},
               {registered,[]},
-              {vsn,"0.0.50"}]}.
+              {vsn,"0.0.51"}]}.
