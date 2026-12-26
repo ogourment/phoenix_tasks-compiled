@@ -4,6 +4,7 @@
                         'Elixir.PhoenixTasks.Command',
                         'Elixir.PhoenixTasks.Components',
                         'Elixir.PhoenixTasks.Data',
+                        'Elixir.PhoenixTasks.GuestAccess',
                         'Elixir.PhoenixTasks.Observation',
                         'Elixir.PhoenixTasks.Planner',
                         'Elixir.PhoenixTasks.Projection',
@@ -16,4 +17,4 @@
                              phoenix_html]},
               {description,"phoenix_tasks"},
               {registered,[]},
-              {vsn,"0.0.51"}]}.
+              {vsn,"0.0.53"}]}.
